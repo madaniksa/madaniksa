@@ -39,7 +39,7 @@ Je suis Madani. J'ai créé trois logiciels qui mettent l'IA à ton service.<br>
 <p align="center"><a href="https://nejm.studio"><picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/madaniksa/madaniksa/main/images/sites-sombre-tel.webp">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/madaniksa/madaniksa/main/images/sites-sombre.webp">
-    <img src="https://raw.githubusercontent.com/madaniksa/madaniksa/main/images/sites-clair.webp" width="100%" alt="Nejm Studio. Des sites dignes d'une grande marque.">
+    <img src="https://raw.githubusercontent.com/madaniksa/madaniksa/main/images/sites-clair.webp" width="100%" alt="Nejm Studio. On rend ton projet aussi crédible qu’une grande marque.">
   </picture></a></p>
 
 **[Découvrir Nejm Studio](https://nejm.studio)** · [Voir des sites](https://github.com/madaniksa/nejm-studio)
